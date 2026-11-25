@@ -24,7 +24,7 @@ proxies:
   servername: ns-api-gw.galioncc.com
   client-fingerprint: ios
 - name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  server: 62.93.166.184
+  server: leviko-se4660.shopingggg.ir
   port: 1270
   udp: true
   type: vmess
@@ -54,32 +54,32 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
-  server: 5.178.109.174
-  port: 14430
+  server: 92.63.189.39
+  port: 8443
   udp: true
   type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
+  uuid: 7aa77858-f235-0003-9434-7ab060848b17
+  flow: xtls-rprx-vision
+  tls: true
+  servername: avelon.onl
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
-  server: sajed.kdns.fr
+  server: pl.galacticworld.online
   port: 443
   udp: true
   type: vless
-  uuid: cffa0e31-7cce-4541-8a2e-4e115873090b
-  network: ws
-  ws-opts:
-    path: /@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe@Ghiinvdikhfe
-    headers:
-      Host: sajed.kdns.fr
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
