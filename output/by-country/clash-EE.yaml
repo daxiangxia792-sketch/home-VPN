@@ -31,13 +31,13 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 03 - xiaohe
-  server: ex.physics.rest
+  server: 31.56.187.52
   port: 443
   udp: true
   type: hysteria2
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   sni: ex.physics.rest
-  skip-cert-verify: false
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
