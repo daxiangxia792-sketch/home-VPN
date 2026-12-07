@@ -31,7 +31,7 @@
         "server_name": "a7e9803d2255.j.cloudfront.hls.ttvnw.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
