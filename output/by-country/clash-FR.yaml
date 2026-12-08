@@ -5,86 +5,85 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - xiaohe
-  server: 198.244.202.215
+  server: 198.244.201.129
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 02 - xiaohe
-  server: 79.137.99.183
+  server: 198.244.202.215
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 03 - xiaohe
-  server: 167.17.64.22
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 04 - xiaohe
   server: 172.99.189.142
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 04 - xiaohe
+  server: 167.17.64.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 05 - xiaohe
-  server: 167.17.64.175
+  server: 79.137.99.183
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 06 - xiaohe
-  server: 23.162.152.22
+  server: 167.17.64.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 07 - xiaohe
-  server: 23.162.152.245
-  port: 443
+  server: 167.17.64.175
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 08 - xiaohe
-  server: 38.109.228.110
+  server: 23.162.152.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 09 - xiaohe
-  server: 104.20.45.141
+  server: 23.162.152.245
   port: 443
   udp: true
-  type: vless
-  uuid: 50414e45-4c5f-5a45-5553-7e7818beb9aa
-  tls: true
-  servername: razk50e1uvss.amirhoseyn-meshki.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/7e7818beb9aafp=unsafe
-    headers:
-      Host: razk50e1uvss.amirhoseyn-meshki.workers.dev
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
 - name: 🇫🇷 法国 (France) 10 - xiaohe
+  server: 38.109.228.110
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 11 - xiaohe
   server: 62.210.7.139
   port: 60111
   udp: true
   type: hysteria2
   password: github.com/Alvin9999-newpac/fanqiang
-  sni: 62.210.7.139
+  sni: css.rbxcdn.com
   skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 11 - xiaohe
-  server: 46.105.222.155
+- name: 🇫🇷 法国 (France) 12 - xiaohe
+  server: 46.105.222.153
   port: 1270
   udp: true
   type: vmess
@@ -94,16 +93,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 12 - xiaohe
-  server: 13.36.234.11
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
-  skip-cert-verify: true
 - name: 🇫🇷 法国 (France) 13 - xiaohe
-  server: 91.134.35.72
+  server: 23.162.152.127
   port: 1270
   udp: true
   type: vmess
@@ -114,37 +105,48 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 14 - xiaohe
-  server: 37.235.217.201
-  port: 443
+  server: 46.105.222.156
+  port: 1270
   udp: true
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 15 - xiaohe
-  server: 167.17.64.27
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 16 - xiaohe
-  server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
+  server: 13.36.234.11
   port: 443
   udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 'off'
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 16 - xiaohe
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 17 - xiaohe
+  server: 51.77.217.70
+  port: 2053
+  udp: true
   type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
   tls: true
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 17 - xiaohe
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+    short-id: a20cbc598110b179
+  servername: www.cloudflare.com
+  client-fingerprint: safari
+- name: 🇫🇷 法国 (France) 18 - xiaohe
   server: 152.228.162.19
   port: 80
   udp: true
@@ -153,28 +155,15 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-    headers:
-      Host: join---i10vpn---join---i10vpn---join---i10vpn---join---i10vpn
-- name: 🇫🇷 法国 (France) 18 - xiaohe
-  server: 152.228.162.19
-  port: 80
-  udp: true
-  type: vless
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  network: ws
-  ws-opts:
-    path: /vless/
 - name: 🇫🇷 法国 (France) 19 - xiaohe
-  server: 152.228.162.19
-  port: 80
+  server: 51.68.34.78
+  port: 20275
   udp: true
   type: vless
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
   network: ws
   ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
+    path: /vless-5
 - name: 🇫🇷 法国 (France) 20 - xiaohe
   server: 152.228.162.19
   port: 80
@@ -211,7 +200,7 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
   network: ws
   ws-opts:
     path: /vless/
@@ -220,33 +209,11 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
   network: ws
   ws-opts:
     path: /vless/
 - name: 🇫🇷 法国 (France) 25 - xiaohe
-  server: 162.19.82.57
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 26 - xiaohe
-  server: 79.137.99.183
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 27 - xiaohe
   server: 152.228.162.19
   port: 80
   udp: true
@@ -255,51 +222,38 @@ proxies:
   network: ws
   ws-opts:
     path: /vless/
-- name: 🇫🇷 法国 (France) 28 - xiaohe
-  server: 46.105.222.157
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 29 - xiaohe
-  server: 138.124.70.41
-  port: 14430
+    headers:
+      Host: 152.228.162.19
+- name: 🇫🇷 法国 (France) 26 - xiaohe
+  server: 152.228.162.19
+  port: 80
   udp: true
   type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
   network: ws
   ws-opts:
-    path: /vless
-- name: 🇫🇷 法国 (France) 30 - xiaohe
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 31 - xiaohe
-  server: 51.77.217.70
-  port: 2053
+    path: /vless/
+- name: 🇫🇷 法国 (France) 27 - xiaohe
+  server: 152.228.162.19
+  port: 80
   udp: true
   type: vless
-  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
-  tls: true
-  reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: a20cbc598110b179
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇫🇷 法国 (France) 32 - xiaohe
-  server: 167.17.64.42
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 152.228.162.19
+- name: 🇫🇷 法国 (France) 28 - xiaohe
+  server: 62.210.124.146
+  port: 22000
+  udp: true
+  type: hysteria2
+  password: dongtaiwang.com
+  sni: www.microsoft.com
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 29 - xiaohe
+  server: 172.99.189.133
   port: 52014
   udp: true
   type: vless
@@ -310,7 +264,42 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 30 - xiaohe
+  server: 91.134.35.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 31 - xiaohe
+  server: 62.210.91.10
+  port: 23576
+  udp: true
+  type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 32 - xiaohe
+  server: 46.105.222.157
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 33 - xiaohe
   server: 167.17.64.176
   port: 52014
@@ -325,70 +314,27 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇷 法国 (France) 34 - xiaohe
-  server: 136.176.67.243
-  port: 8443
+  server: ov-france1.09vpn.com
+  port: 80
   udp: true
-  type: trojan
-  password: 3T6zSwr1A1RXU-ym8BNd-wjRBm5KPV
-  sni: fr.pipewer.com
-  skip-cert-verify: false
+  type: vless
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  network: ws
+  ws-opts:
+    path: /vless/
 - name: 🇫🇷 法国 (France) 35 - xiaohe
-  server: 62.210.91.2
-  port: 23576
+  server: 162.19.82.57
+  port: 1270
   udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 36 - xiaohe
-  server: 46.105.222.153
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 37 - xiaohe
-  server: 23.162.152.127
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 38 - xiaohe
-  server: 62.210.124.146
-  port: 22000
-  udp: true
-  type: hysteria2
-  password: dongtaiwang.com
-  sni: www.microsoft.com
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 39 - xiaohe
-  server: 62.210.91.10
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 40 - xiaohe
-  server: 172.99.189.133
+  server: 167.17.64.42
   port: 52014
   udp: true
   type: vless
@@ -400,31 +346,29 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇷 法国 (France) 41 - xiaohe
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 42 - xiaohe
-  server: 177.202.118.69
-  port: 3356
+- name: 🇫🇷 法国 (France) 37 - xiaohe
+  server: 62.210.91.2
+  port: 23576
   udp: true
   type: vless
-  uuid: f4068b0c-ce37-4de2-9652-9e6dd86a5d49
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  flow: xtls-rprx-vision
   tls: true
-  servername: fr1-v6k.wcloud.su
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇫🇷 法国 (France) 43 - xiaohe
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 38 - xiaohe
+  server: fr30.enzonic.com
+  port: 25707
+  udp: true
+  type: vless
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 法国 (France) 39 - xiaohe
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -435,8 +379,27 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 44 - xiaohe
+  client-fingerprint: edge
+- name: 🇫🇷 法国 (France) 40 - xiaohe
+  server: 79.137.99.183
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 41 - xiaohe
+  server: 77.216.138.73
+  port: 2083
+  udp: true
+  type: trojan
+  password: 7b3109586b86483e3cfbe7acf298df37
+  sni: v.bitfabric.cam
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 42 - xiaohe
   server: 194.122.84.180
   port: 443
   udp: true
@@ -449,14 +412,7 @@ proxies:
     short-id: ee91aef543760cea
   servername: fr3.starmy.store
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 45 - xiaohe
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 46 - xiaohe
+- name: 🇫🇷 法国 (France) 43 - xiaohe
   server: 54.37.136.194
   port: 2053
   udp: true
@@ -468,20 +424,8 @@ proxies:
     short-id: c11f8da39d01266b
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 47 - xiaohe
-  server: 212.16.92.154
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: ''
-- name: 🇫🇷 法国 (France) 48 - xiaohe
-  server: ger10.starmy.store
+- name: 🇫🇷 法国 (France) 44 - xiaohe
+  server: 212.17.225.65
   port: 443
   udp: true
   type: vless
@@ -492,23 +436,8 @@ proxies:
     public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
     short-id: 7a0120ca0e48b68d
   servername: ger10.starmy.store
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 49 - xiaohe
-  server: data.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: data.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: data.plumstatic.com
-- name: 🇫🇷 法国 (France) 50 - xiaohe
+  client-fingerprint: random
+- name: 🇫🇷 法国 (France) 45 - xiaohe
   server: upload.plumstatic.com
   port: 443
   udp: true
@@ -517,84 +446,60 @@ proxies:
   tls: true
   servername: upload.plumstatic.com
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /ws
-- name: 🇫🇷 法国 (France) 51 - xiaohe
+- name: 🇫🇷 法国 (France) 46 - xiaohe
+  server: data.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: data.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇫🇷 法国 (France) 47 - xiaohe
   server: 178.105.133.160
   port: 4443
   udp: true
   type: vless
-  uuid: 82b3631e-18ac-4d41-9737-5fb263228591
+  uuid: c4f594f4-c070-4abc-9e9e-de7e39d60cbc
   tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇫🇷 法国 (France) 52 - xiaohe
-  server: 5.75.195.83
-  port: 56879
-  udp: true
-  type: vless
-  uuid: 1819dd1e-7c37-49da-9129-cfe792e44d62
-  tls: true
-  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /@Marisa_kristi
     headers:
-      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
-- name: 🇫🇷 法国 (France) 53 - xiaohe
-  server: 5.75.195.83
-  port: 56879
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+- name: 🇫🇷 法国 (France) 48 - xiaohe
+  server: 161.97.160.224
+  port: 443
   udp: true
   type: vless
-  uuid: 977d72f6-3be7-4d0d-ae35-b3e933109045
-  tls: true
-  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-- name: 🇫🇷 法国 (France) 54 - xiaohe
-  server: 13.143.137.15
-  port: 31503
-  udp: true
-  type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: m78hB03-8SWrJSS8AGOQpqS7AeDKfFNcT7uhW6ixySs
-    short-id: baae652d789193fc
-  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  servername: passport.yandex.ru
   client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 55 - xiaohe
-  server: 159.194.246.98
-  port: 8443
+- name: 🇫🇷 法国 (France) 49 - xiaohe
+  server: 88.151.197.87
+  port: 2025
   udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 56 - xiaohe
-  server: 159.194.246.98
-  port: 2083
-  udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 57 - xiaohe
+  type: vless
+  uuid: 1697852e-cd5c-472d-b377-0def0f301d98
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇫🇷 法国 (France) 50 - xiaohe
   server: 104.21.74.169
   port: 443
   udp: true
@@ -609,30 +514,20 @@ proxies:
     path: /c97ad0fae176
     headers:
       Host: net-v.bitfabric.cam
-- name: 🇫🇷 法国 (France) 58 - xiaohe
-  server: net-v.bitfabric.cam
-  port: 443
+- name: 🇫🇷 法国 (France) 51 - xiaohe
+  server: 195.216.168.101
+  port: 9543
   udp: true
   type: vless
-  uuid: cbe3fc2b-e734-4ff1-a817-5a6b2a6a30d2
+  uuid: 54b7761a-113d-4f4c-8552-95cf3e314f15
+  flow: xtls-rprx-vision
   tls: true
-  servername: net-v.bitfabric.cam
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /c97ad0fae176
-    headers:
-      Host: net-v.bitfabric.cam
-- name: 🇫🇷 法国 (France) 59 - xiaohe
-  server: v.bitfabric.cam
-  port: 2083
-  udp: true
-  type: trojan
-  password: 7b3109586b86483e3cfbe7acf298df37
-  sni: v.bitfabric.cam
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 60 - xiaohe
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇫🇷 法国 (France) 52 - xiaohe
   server: 145.223.68.58
   port: 443
   udp: true
@@ -645,48 +540,37 @@ proxies:
     short-id: a44ff7d2e80213c2
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 61 - xiaohe
-  server: 37.235.217.177
+- name: 🇫🇷 法国 (France) 53 - xiaohe
+  server: kfz.enzonic.dev
   port: 443
   udp: true
   type: vless
-  uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-  flow: xtls-rprx-vision
+  uuid: 326145ce-3a76-410d-9c40-6b1e0efcc3e8
   tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: crops-video.download
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 62 - xiaohe
-  server: 161.97.160.224
-  port: 443
-  udp: true
-  type: vless
-  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
-    short-id: e6
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 63 - xiaohe
-  server: 51.68.34.78
-  port: 20275
-  udp: true
-  type: vless
-  uuid: 1f6c7131-2910-4e5e-9703-e489c4da0031
+  servername: kfz.enzonic.dev
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vless-5
-- name: 🇫🇷 法国 (France) 64 - xiaohe
-  server: 159.194.246.98
+    path: /
+- name: 🇫🇷 法国 (France) 54 - xiaohe
+  server: 31.57.108.24
+  port: 154
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+- name: 🇫🇷 法国 (France) 55 - xiaohe
+  server: 46.8.220.11
   port: 443
   udp: true
-  type: trojan
-  password: 5GLNLmNZFM
-  sni: 159.194.246.98
-  skip-cert-verify: false
+  type: vless
+  uuid: ca416814-a49f-4994-8558-b0475df6b217
+  tls: true
+  reality-opts:
+    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
+    short-id: 4a6efd81
+  servername: tvsportslive.fr
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -747,15 +631,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 53 - xiaohe
   - 🇫🇷 法国 (France) 54 - xiaohe
   - 🇫🇷 法国 (France) 55 - xiaohe
-  - 🇫🇷 法国 (France) 56 - xiaohe
-  - 🇫🇷 法国 (France) 57 - xiaohe
-  - 🇫🇷 法国 (France) 58 - xiaohe
-  - 🇫🇷 法国 (France) 59 - xiaohe
-  - 🇫🇷 法国 (France) 60 - xiaohe
-  - 🇫🇷 法国 (France) 61 - xiaohe
-  - 🇫🇷 法国 (France) 62 - xiaohe
-  - 🇫🇷 法国 (France) 63 - xiaohe
-  - 🇫🇷 法国 (France) 64 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -816,14 +691,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 53 - xiaohe
   - 🇫🇷 法国 (France) 54 - xiaohe
   - 🇫🇷 法国 (France) 55 - xiaohe
-  - 🇫🇷 法国 (France) 56 - xiaohe
-  - 🇫🇷 法国 (France) 57 - xiaohe
-  - 🇫🇷 法国 (France) 58 - xiaohe
-  - 🇫🇷 法国 (France) 59 - xiaohe
-  - 🇫🇷 法国 (France) 60 - xiaohe
-  - 🇫🇷 法国 (France) 61 - xiaohe
-  - 🇫🇷 法国 (France) 62 - xiaohe
-  - 🇫🇷 法国 (France) 63 - xiaohe
-  - 🇫🇷 法国 (France) 64 - xiaohe
 rules:
 - MATCH,PROXIES
