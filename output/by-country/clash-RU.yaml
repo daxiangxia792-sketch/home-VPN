@@ -18,30 +18,23 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 147.45.97.130
-  port: 2066
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: 4bec3709-0954-4173-ae59-3dee6cb8b961
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: kLCwYNBhCg68BQah9El1lNg6GQ7-7Y7xfTtIs6MiTEg
-    short-id: 1b2a3f
-  servername: google.com
-  client-fingerprint: firefox
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: rub.strauspro.com
-  port: 443
+  server: 95.81.123.150
+  port: 8443
   udp: true
   type: vless
-  uuid: 0ee37a27-ce91-03e9-8861-03a55aad1b40
-  flow: xtls-rprx-vision
+  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
   tls: true
   reality-opts:
-    public-key: gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA
-    short-id: df52bcc58115a930
-  servername: mail.google.com
+    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
+    short-id: 11fabcaec9235f38
+  servername: make-academy.ru
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
