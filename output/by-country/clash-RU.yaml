@@ -18,13 +18,6 @@ proxies:
   servername: www.netlify.com
   client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 159.194.229.179
   port: 443
   udp: true
@@ -37,6 +30,13 @@ proxies:
     short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: eGKDQxf3TC9eZlex7uLlh834sJ/00ZuBQml3SLT7M+o=
 proxy-groups:
 - name: PROXIES
   type: select
