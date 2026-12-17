@@ -18,7 +18,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaohe
-  server: 104.19.229.21
+  server: render.com
   port: 2095
   udp: true
   type: vless
