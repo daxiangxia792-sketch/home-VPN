@@ -27,14 +27,14 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
-      "server": "aisplay.ais.co.th",
+      "server": "13.249.74.88",
       "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
       "transport": {
         "type": "ws",
-        "path": "/yay",
+        "path": "/put",
         "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
     },
@@ -43,12 +43,12 @@
       "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "transport": {
         "type": "ws",
-        "path": "/put",
+        "path": "/yay",
         "headers": {
-          "Host": "ds6fb3q8fg3nh.cloudfront.net"
+          "Host": "d37bawnvqx75hf.cloudfront.net"
         }
       }
     },
@@ -81,18 +81,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
-      "server": "8.213.215.69",
-      "server_port": 53612,
-      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/111"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -102,8 +90,7 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
       ]
     },
     {
@@ -115,8 +102,7 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
