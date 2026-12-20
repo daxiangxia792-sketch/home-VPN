@@ -49,6 +49,14 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 06 - xiaohe",
+      "server": "47.254.207.124",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -57,7 +65,8 @@
         "🇲🇾 马来西亚 (Malaysia) 02 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 03 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 04 - xiaohe",
-        "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe"
+        "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 06 - xiaohe"
       ]
     },
     {
@@ -68,7 +77,8 @@
         "🇲🇾 马来西亚 (Malaysia) 02 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 03 - xiaohe",
         "🇲🇾 马来西亚 (Malaysia) 04 - xiaohe",
-        "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe"
+        "🇲🇾 马来西亚 (Malaysia) 05 - xiaohe",
+        "🇲🇾 马来西亚 (Malaysia) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

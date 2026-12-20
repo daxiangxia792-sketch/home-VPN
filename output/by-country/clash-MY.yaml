@@ -43,6 +43,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇲🇾 马来西亚 (Malaysia) 06 - xiaohe
+  server: 47.254.207.124
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +60,7 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -63,5 +71,6 @@ proxy-groups:
   - 🇲🇾 马来西亚 (Malaysia) 03 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 04 - xiaohe
   - 🇲🇾 马来西亚 (Malaysia) 05 - xiaohe
+  - 🇲🇾 马来西亚 (Malaysia) 06 - xiaohe
 rules:
 - MATCH,PROXIES
