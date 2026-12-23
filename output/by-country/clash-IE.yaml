@@ -5,11 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇪 爱尔兰 (Ireland) 01 - xiaohe
-  server: 18.201.214.56
-  port: 80
+  server: 18.134.64.125
+  port: 46547
   udp: true
-  type: vless
-  uuid: ff1c539d-1ec9-43c6-855e-46167eed6a46
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YirA2MtX0yPRLa3WA1i73R
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
   server: 151.245.149.18
   port: 19999
@@ -31,7 +32,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
-  server: 149.34.243.244
+  server: 151.245.149.17
   port: 1270
   udp: true
   type: vmess
@@ -42,7 +43,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
-  server: 151.245.149.8
+  server: 149.34.243.244
   port: 1270
   udp: true
   type: vmess
@@ -53,7 +54,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 06 - xiaohe
-  server: 151.245.149.17
+  server: 151.245.149.8
   port: 1270
   udp: true
   type: vmess
