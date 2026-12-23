@@ -43,7 +43,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 05 - xiaohe
-  server: 212.60.154.17
+  server: 212.60.154.8
   port: 1270
   udp: true
   type: vmess
@@ -54,7 +54,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 06 - xiaohe
-  server: leviko-tm4499.shopingggg.ir
+  server: 212.60.154.15
   port: 11371
   udp: true
   type: vmess
@@ -65,7 +65,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇲 TM 07 - xiaohe
-  server: 212.60.154.8
+  server: 212.60.154.17
   port: 1270
   udp: true
   type: vmess
