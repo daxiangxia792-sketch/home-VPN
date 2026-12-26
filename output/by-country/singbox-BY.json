@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe",
-      "server": "196.196.148.207",
+      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe",
+      "server": "82.41.188.192",
       "server_port": 443,
-      "uuid": "1b60a0a8-1e24-491e-9445-038a790721af",
+      "uuid": "71200edc-e9b3-427c-bb41-e0fee2e09e99",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "5889fet.es18.fenwould.pics",
+        "server_name": "291376t.by3.yarrowly.pics",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U",
-          "short_id": "39437118b75c6fdd"
+          "public_key": "PEXapkVQZ3gC9Clh17uVr5ONfRHbkWir6Rti-nI5gwc",
+          "short_id": "9837aeed12902f31"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
+        "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇲 亚美尼亚 (Armenia) 01 - xiaohe"
+        "🇧🇾 白俄罗斯 (Belarus) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

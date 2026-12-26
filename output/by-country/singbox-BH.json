@@ -5,26 +5,23 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇦🇱 AL 01 - xiaohe",
-      "server": "164.5.225.85",
+      "tag": "🇧🇭 BH 01 - xiaohe",
+      "server": "38.54.2.249",
       "server_port": 443,
-      "uuid": "fdd021cd-0d98-4fda-bcbd-3617f319c226",
+      "uuid": "0c2f6be2-2152-412f-8919-fb6d5ebecb33",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "b4a5cag.al1.safetunn.shop",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "oeeTbPn9yls8qtMsABLLGk43DpeA9fr-9nx6OPdwi2c",
-          "short_id": "f1b47d22af96fe55"
+          "public_key": "AZtOSag0TsRi6PqB5a8neLmsMZf2i9yRT-CsbTBI0HI",
+          "short_id": "77c67b671efb02c2"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "03fb56bb7dc2"
       }
     },
     {
@@ -32,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇱 AL 01 - xiaohe"
+        "🇧🇭 BH 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇱 AL 01 - xiaohe"
+        "🇧🇭 BH 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
