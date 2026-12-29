@@ -12,6 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 136.176.124.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 136.176.124.8
   port: 1270
   udp: true
@@ -22,14 +35,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 84.75.64.108
   port: 443
   udp: true
@@ -41,47 +54,17 @@ proxies:
     public-key: WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY
     short-id: 44c5c40fa91e2b97
   servername: bcd707t.es21.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: 168.113.187.116
-  port: 443
-  udp: true
-  type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
-  flow: xtls-rprx-vision
-  tls: true
-  servername: files.vpvi.store
-  skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: ''
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: 185.223.57.104
-  port: 443
+  server: 194.26.229.207
+  port: 2200
   udp: true
   type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-    short-id: 2c88f347d4db6b6c
-  servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: random
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 95.129.236.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.playremote.stream
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
   network: ws
   ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+    path: /v1
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -96,19 +79,21 @@ proxies:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
-  server: 136.176.124.7
-  port: 52014
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
+  server: 95.129.236.176
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 00000000-0000-0001-0000-000000000000
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+  servername: cdn.playremote.stream
+  skip-cert-verify: false
   client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: cdn.playremote.stream
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,7 +107,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -136,6 +120,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaohe
-  - 🇷🇺 俄罗斯 (Russia) 09 - xiaohe
 rules:
 - MATCH,PROXIES
